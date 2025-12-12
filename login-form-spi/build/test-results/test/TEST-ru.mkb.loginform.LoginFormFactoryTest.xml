@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.mkb.loginform.LoginFormFactoryTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-12-03T10:27:38" hostname="MacBook-Pro.local" time="0.003">
+  <properties/>
+  <testcase name="should have correct display type()" classname="ru.mkb.loginform.LoginFormFactoryTest" time="0.001"/>
+  <testcase name="should not allow user setup()" classname="ru.mkb.loginform.LoginFormFactoryTest" time="0.0"/>
+  <testcase name="should create authenticator with correct configuration()" classname="ru.mkb.loginform.LoginFormFactoryTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

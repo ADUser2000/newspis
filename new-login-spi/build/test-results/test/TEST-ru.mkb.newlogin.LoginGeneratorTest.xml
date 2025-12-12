@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.mkb.newlogin.LoginGeneratorTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-12-03T10:02:42" hostname="MacBook-Pro.local" time="0.023">
+  <properties/>
+  <testcase name="should respect availability check()" classname="ru.mkb.newlogin.LoginGeneratorTest" time="0.016"/>
+  <testcase name="should filter out non-latin characters from lastname()" classname="ru.mkb.newlogin.LoginGeneratorTest" time="0.002"/>
+  <testcase name="should generate unique logins with correct format()" classname="ru.mkb.newlogin.LoginGeneratorTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

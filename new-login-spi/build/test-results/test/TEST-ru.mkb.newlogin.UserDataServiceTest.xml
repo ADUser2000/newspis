@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.mkb.newlogin.UserDataServiceTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-12-03T10:02:42" hostname="MacBook-Pro.local" time="0.213">
+  <properties/>
+  <testcase name="should return null when URL is not configured()" classname="ru.mkb.newlogin.UserDataServiceTest" time="0.213"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[дек. 03, 2025 1:02:43 PM ru.mkb.newlogin.service.UserDataService requestUserData
+WARNING: userId: user-123 | User data service URL is not configured
+]]></system-err>
+</testsuite>
